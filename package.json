@@ -12,7 +12,8 @@
     "build:weapp": "pnpm -r --if-present build:weapp",
     "typecheck": "pnpm -r --if-present typecheck",
     "sync:cloudfunctions": "node scripts/sync-cloudfunctions.mjs",
-    "check:cloudfunctions": "node scripts/sync-cloudfunctions.mjs --check"
+    "check:cloudfunctions": "node scripts/sync-cloudfunctions.mjs --check",
+    "prepare": "husky"
   },
   "pnpm": {
     "overrides": {
@@ -34,5 +35,10 @@
       "webpack@>=5.0.0-alpha.0 <5.94.0": ">=5.94.0",
       "webpack-dev-server@<=5.2.0": ">=5.2.1"
     }
+  },
+  "devDependencies": {
+    "husky": "^9.1.7",
+    "lint-staged": "^17.6.0",
+    "prettier": "^3.2.0"
   }
 }
