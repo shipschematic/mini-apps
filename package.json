@@ -13,5 +13,26 @@
     "typecheck": "pnpm -r --if-present typecheck",
     "sync:cloudfunctions": "node scripts/sync-cloudfunctions.mjs",
     "check:cloudfunctions": "node scripts/sync-cloudfunctions.mjs --check"
+  },
+  "pnpm": {
+    "overrides": {
+      "cross-spawn@>=7.0.0 <7.0.5": ">=7.0.5",
+      "decode-uri-component@<0.2.1": ">=0.2.1",
+      "esbuild@<=0.24.2": ">=0.25.0",
+      "glob@>=10.2.0 <10.5.0": ">=10.5.0",
+      "got@<11.8.5": ">=11.8.5",
+      "http-cache-semantics@<4.1.1": ">=4.1.1",
+      "lodash-es@>=4.0.0 <4.18.0": ">=4.18.0",
+      "minimatch@<3.1.4": ">=3.1.4",
+      "minimatch@>=5.0.0 <5.1.8": ">=5.1.8",
+      "minimatch@>=9.0.0 <9.0.7": ">=9.0.7",
+      "node-forge@<1.4.4": ">=1.4.4",
+      "postcss@<8.4.31": ">=8.4.31",
+      "serialize-javascript@<7.0.3": ">=7.0.3",
+      "swiper@>=6.5.1 <12.1.2": ">=12.1.2",
+      "tar@<7.5.18": ">=7.5.18",
+      "webpack@>=5.0.0-alpha.0 <5.94.0": ">=5.94.0",
+      "webpack-dev-server@<=5.2.0": ">=5.2.1"
+    }
   }
 }
