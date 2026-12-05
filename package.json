@@ -13,7 +13,9 @@
     "typecheck": "pnpm -r --if-present typecheck",
     "sync:cloudfunctions": "node scripts/sync-cloudfunctions.mjs",
     "check:cloudfunctions": "node scripts/sync-cloudfunctions.mjs --check",
-    "prepare": "husky"
+    "prepare": "husky",
+    "lint:boundaries": "depcruise packages",
+    "check": "pnpm run typecheck && pnpm run lint:boundaries"
   },
   "pnpm": {
     "overrides": {
@@ -37,6 +39,7 @@
     }
   },
   "devDependencies": {
+    "dependency-cruiser": "^18.9.0",
     "husky": "^9.1.7",
     "lint-staged": "^17.6.0",
     "prettier": "^3.2.0"
