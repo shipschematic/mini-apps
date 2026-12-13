@@ -79,7 +79,6 @@
     "eslint-plugin-react-hooks": "^4.6.0",
     "jest": "^30.3.0",
     "stylelint": "^15.10.0",
-    "svgexport": "^0.4.2",
     "ts-jest": "^29.4.9",
     "typescript": "^5.2.0"
   }

@@ -80,9 +80,3 @@ node-linker=hoisted
 ```
 
 This is deliberate for Taro and WeChat DevTools compatibility. If a build still fails on a pnpm symlink, run the app build once with npm to compare, then fix the package list rather than enabling more hoisting flags.
-
-The dependency tree includes an old Puppeteer. Its postinstall can fail while downloading Chromium. `.npmrc` sets `puppeteer_skip_download=true`; if the postinstall still runs, use:
-
-```bash
-PUPPETEER_SKIP_DOWNLOAD=1 PUPPETEER_SKIP_CHROMIUM_DOWNLOAD=1 pnpm install --frozen-lockfile
-```
